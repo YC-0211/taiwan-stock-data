@@ -2,8 +2,8 @@
   "schema_version": "0.1",
   "research_only": true,
   "modifies_v1_1_selection": false,
-  "target_date": "20261202",
-  "snapshot_count": 36,
+  "target_date": "20261203",
+  "snapshot_count": 37,
   "universe_size": 61,
   "records": {
     "2301": {
@@ -12,21 +12,12 @@
       "market": "TWSE",
       "theme": "電源/伺服器",
       "selected_today": true,
-      "selected_streak": 2,
+      "selected_streak": 3,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流入",
+      "flow_streak": 2,
+      "quadrant": "量增＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 2557672,
-          "volume_change_pct": 67.54409483132073,
-          "close": 210.5
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -44,6 +35,15 @@
           "institutional_net": 1575743,
           "volume_change_pct": -31.68672562007082,
           "close": 209.5
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 4120042,
+          "volume_change_pct": 58.41351067511913,
+          "close": 230.0
         }
       ]
     },
@@ -52,22 +52,13 @@
       "name": "聯電",
       "market": "TWSE",
       "theme": "晶圓代工",
-      "selected_today": true,
-      "selected_streak": 4,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量縮＋法人資金流出",
+      "selected_today": false,
+      "selected_streak": 0,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 32012519,
-          "volume_change_pct": 43.91851640722384,
-          "close": 91.6
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -85,6 +76,15 @@
           "institutional_net": -20394605,
           "volume_change_pct": -30.90745148616604,
           "close": 92.9
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 2905211,
+          "volume_change_pct": -48.940035806994445,
+          "close": 94.7
         }
       ]
     },
@@ -94,21 +94,12 @@
       "market": "TWSE",
       "theme": "電源/資料中心",
       "selected_today": true,
-      "selected_streak": 1,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 31,
-      "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 2,
+      "selected_streak": 2,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量增＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -1390977,
-          "volume_change_pct": 56.27958075612285,
-          "close": 1165.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -126,6 +117,15 @@
           "institutional_net": -1206374,
           "volume_change_pct": -10.4083646223608,
           "close": 1125.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 3225222,
+          "volume_change_pct": 28.46447920404358,
+          "close": 1235.0
         }
       ]
     },
@@ -134,22 +134,13 @@
       "name": "鴻海",
       "market": "TWSE",
       "theme": "AI伺服器/電子製造",
-      "selected_today": false,
-      "selected_streak": 0,
+      "selected_today": true,
+      "selected_streak": 1,
       "flow_direction": "INFLOW",
-      "flow_streak": 4,
+      "flow_streak": 5,
       "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 2,
+      "quadrant_streak": 3,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 3345904,
-          "volume_change_pct": 115.27653073788105,
-          "close": 227.5
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -167,6 +158,15 @@
           "institutional_net": 371919,
           "volume_change_pct": -8.109200816410421,
           "close": 224.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 7027352,
+          "volume_change_pct": -21.169350829126053,
+          "close": 228.0
         }
       ]
     },
@@ -176,21 +176,12 @@
       "market": "TWSE",
       "theme": "ODM",
       "selected_today": true,
-      "selected_streak": 11,
+      "selected_streak": 12,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 18,
-      "quadrant": "量增＋法人資金流出",
+      "flow_streak": 19,
+      "quadrant": "量縮＋法人資金流出",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -12233982,
-          "volume_change_pct": 48.308317569881986,
-          "close": 26.95
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -208,6 +199,15 @@
           "institutional_net": -9202730,
           "volume_change_pct": 74.54355630428411,
           "close": 26.2
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -5841958,
+          "volume_change_pct": -21.24310403891243,
+          "close": 26.85
         }
       ]
     },
@@ -217,21 +217,12 @@
       "market": "TWSE",
       "theme": "晶圓代工/AI晶片",
       "selected_today": true,
-      "selected_streak": 1,
-      "flow_direction": "INFLOW",
+      "selected_streak": 2,
+      "flow_direction": "OUTFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流入",
+      "quadrant": "量縮＋法人資金流出",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 5101731,
-          "volume_change_pct": 58.33291279943103,
-          "close": 2280.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -249,6 +240,15 @@
           "institutional_net": 5422340,
           "volume_change_pct": -24.995303719357377,
           "close": 2310.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -1041311,
+          "volume_change_pct": -16.734590746145084,
+          "close": 2315.0
         }
       ]
     },
@@ -258,21 +258,12 @@
       "market": "TWSE",
       "theme": "記憶體",
       "selected_today": true,
-      "selected_streak": 4,
-      "flow_direction": "OUTFLOW",
+      "selected_streak": 5,
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 5647129,
-          "volume_change_pct": 78.88376932062127,
-          "close": 114.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -290,6 +281,15 @@
           "institutional_net": -19946078,
           "volume_change_pct": -6.831979383883057,
           "close": 114.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 4325785,
+          "volume_change_pct": -50.656066483203155,
+          "close": 120.0
         }
       ]
     },
@@ -300,20 +300,11 @@
       "theme": "網通/AI資料中心",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -875098,
-          "volume_change_pct": 76.48615402139012,
-          "close": 1620.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -331,6 +322,15 @@
           "institutional_net": -9691,
           "volume_change_pct": -33.86886216398485,
           "close": 1595.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1112326,
+          "volume_change_pct": -27.203445672698013,
+          "close": 1720.0
         }
       ]
     },
@@ -339,22 +339,13 @@
       "name": "英業達",
       "market": "TWSE",
       "theme": "伺服器/ODM",
-      "selected_today": false,
-      "selected_streak": 0,
+      "selected_today": true,
+      "selected_streak": 1,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
+      "flow_streak": 2,
       "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -448704,
-          "volume_change_pct": 19.15081610475051,
-          "close": 42.4
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -372,6 +363,15 @@
           "institutional_net": 394032,
           "volume_change_pct": -7.206713586578828,
           "close": 42.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 3588867,
+          "volume_change_pct": -42.75899543467593,
+          "close": 43.0
         }
       ]
     },
@@ -381,21 +381,12 @@
       "market": "TWSE",
       "theme": "PCB/AI伺服器",
       "selected_today": true,
-      "selected_streak": 2,
+      "selected_streak": 3,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
+      "flow_streak": 3,
       "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 732998,
-          "volume_change_pct": 35.86172021637357,
-          "close": 1020.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -413,6 +404,15 @@
           "institutional_net": -1825605,
           "volume_change_pct": -6.994029071685992,
           "close": 921.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -889976,
+          "volume_change_pct": -3.9476568813775814,
+          "close": 958.0
         }
       ]
     },
@@ -421,22 +421,13 @@
       "name": "瑞昱",
       "market": "TWSE",
       "theme": "IC設計/網通",
-      "selected_today": true,
-      "selected_streak": 1,
+      "selected_today": false,
+      "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 12,
-      "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 2,
+      "flow_streak": 13,
+      "quadrant": "量增＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 238543,
-          "volume_change_pct": 186.2937579185746,
-          "close": 736.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -454,6 +445,15 @@
           "institutional_net": 881309,
           "volume_change_pct": -32.53281260979322,
           "close": 729.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 336658,
+          "volume_change_pct": 20.90011291437046,
+          "close": 709.0
         }
       ]
     },
@@ -464,20 +464,11 @@
       "theme": "AI伺服器/ODM",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 3,
-      "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -1336227,
-          "volume_change_pct": 85.24762140097178,
-          "close": 277.5
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -495,6 +486,15 @@
           "institutional_net": -215759,
           "volume_change_pct": -12.234970569828397,
           "close": 273.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1979753,
+          "volume_change_pct": -31.42342859473135,
+          "close": 278.0
         }
       ]
     },
@@ -503,22 +503,13 @@
       "name": "台光電",
       "market": "TWSE",
       "theme": "CCL/高速材料",
-      "selected_today": true,
-      "selected_streak": 1,
+      "selected_today": false,
+      "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 2,
+      "flow_streak": 3,
       "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -1216783,
-          "volume_change_pct": 16.786545495588136,
-          "close": 3965.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -536,6 +527,15 @@
           "institutional_net": 597517,
           "volume_change_pct": -31.31960952900863,
           "close": 4180.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 277533,
+          "volume_change_pct": -16.614181146267704,
+          "close": 4595.0
         }
       ]
     },
@@ -544,22 +544,13 @@
       "name": "南亞科",
       "market": "TWSE",
       "theme": "記憶體",
-      "selected_today": false,
-      "selected_streak": 0,
+      "selected_today": true,
+      "selected_streak": 1,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 1,
+      "flow_streak": 2,
       "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 6835901,
-          "volume_change_pct": 22.373931552188253,
-          "close": 338.5
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -577,6 +568,15 @@
           "institutional_net": -706923,
           "volume_change_pct": -1.6916732444074545,
           "close": 357.5
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -2014914,
+          "volume_change_pct": -31.390801382936417,
+          "close": 369.0
         }
       ]
     },
@@ -588,19 +588,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 1,
+      "flow_streak": 2,
       "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 21874,
-          "volume_change_pct": 144.62581664559426,
-          "close": 125.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -618,6 +609,15 @@
           "institutional_net": -224490,
           "volume_change_pct": -19.67283975176389,
           "close": 127.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -87184,
+          "volume_change_pct": -35.92216627518666,
+          "close": 130.0
         }
       ]
     },
@@ -626,22 +626,13 @@
       "name": "聯發科",
       "market": "TWSE",
       "theme": "IC設計/AI邊緣運算",
-      "selected_today": true,
-      "selected_streak": 2,
-      "flow_direction": "OUTFLOW",
+      "selected_today": false,
+      "selected_streak": 0,
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 2008998,
-          "volume_change_pct": 57.85112327859005,
-          "close": 3995.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -659,6 +650,15 @@
           "institutional_net": -1366293,
           "volume_change_pct": 4.692627647386716,
           "close": 3925.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 294300,
+          "volume_change_pct": -33.195700461940156,
+          "close": 3995.0
         }
       ]
     },
@@ -669,20 +669,11 @@
       "theme": "伺服器機殼",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 232049,
-          "volume_change_pct": -27.903676977338144,
-          "close": 63.7
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -700,6 +691,15 @@
           "institutional_net": -196825,
           "volume_change_pct": 6.533222224499036,
           "close": 64.2
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 242668,
+          "volume_change_pct": -16.164444164234716,
+          "close": 65.9
         }
       ]
     },
@@ -711,19 +711,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
+      "flow_streak": 2,
       "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 64444,
-          "volume_change_pct": 12.182863458381776,
-          "close": 3020.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -741,6 +732,15 @@
           "institutional_net": 154973,
           "volume_change_pct": -25.135696001848974,
           "close": 2830.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 900287,
+          "volume_change_pct": -9.519440269835577,
+          "close": 3045.0
         }
       ]
     },
@@ -749,22 +749,13 @@
       "name": "聯詠",
       "market": "TWSE",
       "theme": "IC設計",
-      "selected_today": true,
-      "selected_streak": 2,
+      "selected_today": false,
+      "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 4,
+      "flow_streak": 5,
       "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 2,
+      "quadrant_streak": 3,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 51910,
-          "volume_change_pct": 85.92809210557384,
-          "close": 456.5
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -782,6 +773,15 @@
           "institutional_net": 983501,
           "volume_change_pct": -35.24445790746215,
           "close": 454.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 443970,
+          "volume_change_pct": -47.57120314040078,
+          "close": 456.0
         }
       ]
     },
@@ -792,20 +792,11 @@
       "theme": "ASIC/IP",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 1358786,
-          "volume_change_pct": 2.8746621356365853,
-          "close": 174.5
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -823,6 +814,15 @@
           "institutional_net": -602478,
           "volume_change_pct": -4.298811152228643,
           "close": 174.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 802368,
+          "volume_change_pct": -39.90822523302775,
+          "close": 183.0
         }
       ]
     },
@@ -831,22 +831,13 @@
       "name": "欣興",
       "market": "TWSE",
       "theme": "PCB/載板",
-      "selected_today": true,
-      "selected_streak": 12,
+      "selected_today": false,
+      "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
-      "quadrant": "量增＋法人資金流入",
+      "flow_streak": 2,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 426385,
-          "volume_change_pct": -15.561920035792875,
-          "close": 710.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -864,6 +855,15 @@
           "institutional_net": 3905012,
           "volume_change_pct": 150.61062743709948,
           "close": 759.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 2360990,
+          "volume_change_pct": -27.979754274403255,
+          "close": 826.0
         }
       ]
     },
@@ -874,20 +874,11 @@
       "theme": "光通訊",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 124927,
-          "volume_change_pct": 15.44715447154472,
-          "close": 1530.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -905,6 +896,15 @@
           "institutional_net": -136473,
           "volume_change_pct": 298.80365939479236,
           "close": 1665.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 219128,
+          "volume_change_pct": -20.98111875772013,
+          "close": 1830.0
         }
       ]
     },
@@ -916,19 +916,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 11,
+      "flow_streak": 12,
       "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -24752,
-          "volume_change_pct": 30.219780219780223,
-          "close": 1605.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -946,6 +937,15 @@
           "institutional_net": -15440,
           "volume_change_pct": -38.02816901408451,
           "close": 1635.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -3035,
+          "volume_change_pct": -29.54545454545454,
+          "close": 1735.0
         }
       ]
     },
@@ -956,20 +956,11 @@
       "theme": "AI散熱/金屬零組件",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量平／法人中性",
-          "institutional_direction": "FLAT",
-          "institutional_net": 0,
-          "volume_change_pct": 15.8176943699732,
-          "close": 53.1
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -987,6 +978,15 @@
           "institutional_net": -767223,
           "volume_change_pct": 241.13475177304963,
           "close": 55.3
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 152348,
+          "volume_change_pct": -31.392931392931388,
+          "close": 60.8
         }
       ]
     },
@@ -995,22 +995,13 @@
       "name": "波若威",
       "market": "TPEx",
       "theme": "光通訊",
-      "selected_today": false,
-      "selected_streak": 0,
+      "selected_today": true,
+      "selected_streak": 1,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流入",
+      "flow_streak": 2,
+      "quadrant": "量增＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -197949,
-          "volume_change_pct": 42.13811939133827,
-          "close": 391.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1028,6 +1019,15 @@
           "institutional_net": 375471,
           "volume_change_pct": -59.60445555808138,
           "close": 401.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1147368,
+          "volume_change_pct": 3.3014443819170847,
+          "close": 441.0
         }
       ]
     },
@@ -1038,20 +1038,11 @@
       "theme": "AI伺服器/ODM",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 3299581,
-          "volume_change_pct": 73.02495388758403,
-          "close": 167.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -1069,6 +1060,15 @@
           "institutional_net": -721849,
           "volume_change_pct": -30.94643164699321,
           "close": 165.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 791998,
+          "volume_change_pct": -11.524574108483709,
+          "close": 167.0
         }
       ]
     },
@@ -1080,19 +1080,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流入",
+      "flow_streak": 2,
+      "quadrant": "量增＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 793278,
-          "volume_change_pct": 34.08048904737646,
-          "close": 872.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1110,6 +1101,15 @@
           "institutional_net": 419069,
           "volume_change_pct": -24.139806881544946,
           "close": 894.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 335857,
+          "volume_change_pct": 46.68339906776622,
+          "close": 983.0
         }
       ]
     },
@@ -1121,19 +1121,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 3,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 3,
+      "flow_streak": 4,
+      "quadrant": "量縮＋法人資金流出",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -231436,
-          "volume_change_pct": 96.40718562874251,
-          "close": 286.5
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1151,6 +1142,15 @@
           "institutional_net": -1155181,
           "volume_change_pct": 225.11239563262686,
           "close": 300.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -153003,
+          "volume_change_pct": -52.37060450414857,
+          "close": 322.0
         }
       ]
     },
@@ -1160,21 +1160,12 @@
       "market": "TWSE",
       "theme": "ASIC/AI晶片",
       "selected_today": true,
-      "selected_streak": 1,
-      "flow_direction": "INFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流入",
+      "selected_streak": 2,
+      "flow_direction": "OUTFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流出",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -142056,
-          "volume_change_pct": 0.4606304278440332,
-          "close": 5595.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1192,6 +1183,15 @@
           "institutional_net": 466933,
           "volume_change_pct": 338.55798288416173,
           "close": 6380.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -343511,
+          "volume_change_pct": -43.99452808921814,
+          "close": 6620.0
         }
       ]
     },
@@ -1201,21 +1201,12 @@
       "market": "TWSE",
       "theme": "顯示/先進封裝相關",
       "selected_today": true,
-      "selected_streak": 22,
+      "selected_streak": 23,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
-      "quadrant": "量增＋法人資金流入",
+      "flow_streak": 2,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 26441690,
-          "volume_change_pct": 70.42534161482376,
-          "close": 35.45
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -1233,6 +1224,15 @@
           "institutional_net": 3160775,
           "volume_change_pct": 6.7613420917616684,
           "close": 35.6
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 12447912,
+          "volume_change_pct": -41.2125863685638,
+          "close": 37.0
         }
       ]
     },
@@ -1241,22 +1241,13 @@
       "name": "力旺",
       "market": "TPEx",
       "theme": "矽智財/IP",
-      "selected_today": false,
-      "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "selected_today": true,
+      "selected_streak": 1,
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量增＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 249099,
-          "volume_change_pct": 15.17857142857142,
-          "close": 2050.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1274,6 +1265,15 @@
           "institutional_net": -62017,
           "volume_change_pct": 102.01612903225805,
           "close": 2170.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 344853,
+          "volume_change_pct": 34.830339321357286,
+          "close": 2360.0
         }
       ]
     },
@@ -1284,20 +1284,11 @@
       "theme": "高速連接器",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "INFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流入",
+      "flow_direction": "OUTFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流出",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -97142,
-          "volume_change_pct": 1315.233259582837,
-          "close": 1575.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1315,6 +1306,15 @@
           "institutional_net": 175478,
           "volume_change_pct": 3.9715160216852397,
           "close": 1695.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -52424,
+          "volume_change_pct": -52.08218273004519,
+          "close": 1740.0
         }
       ]
     },
@@ -1325,20 +1325,11 @@
       "theme": "半導體設備",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 87057,
-          "volume_change_pct": 98.53927844316868,
-          "close": 432.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1356,6 +1347,15 @@
           "institutional_net": -1098883,
           "volume_change_pct": 180.36929409556598,
           "close": 454.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 282609,
+          "volume_change_pct": -53.74862592780172,
+          "close": 480.0
         }
       ]
     },
@@ -1367,19 +1367,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 1,
+      "flow_streak": 2,
       "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 28246,
-          "volume_change_pct": 6.464193954708453,
-          "close": 140.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1397,6 +1388,15 @@
           "institutional_net": -135367,
           "volume_change_pct": -28.071273800775252,
           "close": 137.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -190731,
+          "volume_change_pct": -34.48630054394416,
+          "close": 138.0
         }
       ]
     },
@@ -1407,20 +1407,11 @@
       "theme": "散熱/伺服器零組件",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 3,
-      "quadrant": "量縮＋法人資金流出",
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -150767,
-          "volume_change_pct": -27.792847689061862,
-          "close": 5210.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1438,6 +1429,15 @@
           "institutional_net": -206461,
           "volume_change_pct": -37.14235555345705,
           "close": 5155.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 27753,
+          "volume_change_pct": -84.52763376265635,
+          "close": 5415.0
         }
       ]
     },
@@ -1448,20 +1448,11 @@
       "theme": "ASIC/AI晶片",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 660521,
-          "volume_change_pct": 11.01346009995423,
-          "close": 3950.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1479,6 +1470,15 @@
           "institutional_net": -384651,
           "volume_change_pct": -10.645603198271692,
           "close": 3930.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 273279,
+          "volume_change_pct": -48.718444213460955,
+          "close": 4200.0
         }
       ]
     },
@@ -1487,22 +1487,13 @@
       "name": "貿聯-KY",
       "market": "TWSE",
       "theme": "高速傳輸/連接器",
-      "selected_today": true,
-      "selected_streak": 1,
+      "selected_today": false,
+      "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 1,
-      "quadrant": "量增＋法人資金流入",
+      "flow_streak": 2,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -83230,
-          "volume_change_pct": 18.904288063325136,
-          "close": 1825.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1520,6 +1511,15 @@
           "institutional_net": 423425,
           "volume_change_pct": 100.40030094247192,
           "close": 1695.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 201944,
+          "volume_change_pct": -65.9908164354331,
+          "close": 1790.0
         }
       ]
     },
@@ -1530,20 +1530,11 @@
       "theme": "封裝測試",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 3992395,
-          "volume_change_pct": 84.80109221684499,
-          "close": 563.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -1561,6 +1552,15 @@
           "institutional_net": -427111,
           "volume_change_pct": -40.593960279473905,
           "close": 564.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 3528225,
+          "volume_change_pct": -24.28461053627663,
+          "close": 588.0
         }
       ]
     },
@@ -1571,20 +1571,11 @@
       "theme": "ODM",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 4,
-      "quadrant": "量增＋法人資金流出",
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -174749,
-          "volume_change_pct": 236.79902100937898,
-          "close": 85.6
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1602,6 +1593,15 @@
           "institutional_net": -292904,
           "volume_change_pct": 0.30086707081831143,
           "close": 84.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1100702,
+          "volume_change_pct": -49.83592690528245,
+          "close": 86.6
         }
       ]
     },
@@ -1612,20 +1612,11 @@
       "theme": "高速傳輸IC",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -250152,
-          "volume_change_pct": 304.1044776119403,
-          "close": 384.5
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1643,6 +1634,15 @@
           "institutional_net": -138283,
           "volume_change_pct": 100.23696682464455,
           "close": 387.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 82811,
+          "volume_change_pct": -61.77514792899408,
+          "close": 395.0
         }
       ]
     },
@@ -1653,20 +1653,11 @@
       "theme": "光通訊",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 596515,
-          "volume_change_pct": -0.108108108108107,
-          "close": 296.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1684,6 +1675,15 @@
           "institutional_net": -1345992,
           "volume_change_pct": 10.775725593667552,
           "close": 304.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 635684,
+          "volume_change_pct": -30.926067073170728,
+          "close": 334.0
         }
       ]
     },
@@ -1695,19 +1695,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 5,
+      "flow_streak": 6,
       "quadrant": "量縮＋法人資金流入",
-      "quadrant_streak": 1,
+      "quadrant_streak": 2,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 36616,
-          "volume_change_pct": 23.0457539337827,
-          "close": 1150.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1725,6 +1716,15 @@
           "institutional_net": 78795,
           "volume_change_pct": -37.07662105483649,
           "close": 1170.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 19992,
+          "volume_change_pct": -24.13519030329305,
+          "close": 1185.0
         }
       ]
     },
@@ -1736,19 +1736,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 4,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_streak": 5,
+      "quadrant": "量縮＋法人資金流出",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -56577,
-          "volume_change_pct": -8.968609865470857,
-          "close": 10560.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1766,6 +1757,15 @@
           "institutional_net": -1364,
           "volume_change_pct": 1.8045112781954975,
           "close": 11165.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -840,
+          "volume_change_pct": -47.26735598227474,
+          "close": 11525.0
         }
       ]
     },
@@ -1776,20 +1776,11 @@
       "theme": "網通",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 544068,
-          "volume_change_pct": 16.43337002264369,
-          "close": 70.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1807,6 +1798,15 @@
           "institutional_net": -140748,
           "volume_change_pct": 8.855935210443988,
           "close": 68.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 249773,
+          "volume_change_pct": -39.19769811247935,
+          "close": 69.5
         }
       ]
     },
@@ -1818,19 +1818,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "flow_streak": 2,
+      "quadrant": "量縮＋法人資金流出",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 304254,
-          "volume_change_pct": -1.0275229357798121,
-          "close": 762.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1848,6 +1839,15 @@
           "institutional_net": -626691,
           "volume_change_pct": 26.750127746550834,
           "close": 814.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -122892,
+          "volume_change_pct": -57.08526506752671,
+          "close": 857.0
         }
       ]
     },
@@ -1858,20 +1858,11 @@
       "theme": "光學/機器視覺",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 277929,
-          "volume_change_pct": -9.259424868436883,
-          "close": 64.1
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1889,6 +1880,15 @@
           "institutional_net": -480143,
           "volume_change_pct": -11.889612636170932,
           "close": 63.9
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 387231,
+          "volume_change_pct": -45.59497371907679,
+          "close": 66.4
         }
       ]
     },
@@ -1897,22 +1897,13 @@
       "name": "聯茂",
       "market": "TWSE",
       "theme": "CCL",
-      "selected_today": true,
-      "selected_streak": 1,
-      "flow_direction": "OUTFLOW",
+      "selected_today": false,
+      "selected_streak": 0,
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量增＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -89836,
-          "volume_change_pct": 57.766573358853535,
-          "close": 447.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1930,6 +1921,15 @@
           "institutional_net": -4078048,
           "volume_change_pct": 105.60106095377466,
           "close": 516.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1218336,
+          "volume_change_pct": -54.0326091065976,
+          "close": 567.0
         }
       ]
     },
@@ -1938,22 +1938,13 @@
       "name": "旺矽",
       "market": "TPEx",
       "theme": "半導體測試",
-      "selected_today": true,
-      "selected_streak": 1,
+      "selected_today": false,
+      "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 4,
-      "quadrant": "量增＋法人資金流入",
+      "flow_streak": 5,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 169819,
-          "volume_change_pct": 32.25352112676057,
-          "close": 4320.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -1971,6 +1962,15 @@
           "institutional_net": 309669,
           "volume_change_pct": 335.0785340314136,
           "close": 4600.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1136,
+          "volume_change_pct": -33.21299638989169,
+          "close": 5060.0
         }
       ]
     },
@@ -1979,22 +1979,13 @@
       "name": "台燿",
       "market": "TPEx",
       "theme": "CCL/高速材料",
-      "selected_today": false,
-      "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 2,
+      "selected_today": true,
+      "selected_streak": 1,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量增＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 596094,
-          "volume_change_pct": 244.8293963254593,
-          "close": 800.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2012,6 +2003,15 @@
           "institutional_net": -535668,
           "volume_change_pct": -29.663369155220266,
           "close": 784.0
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 1382131,
+          "volume_change_pct": 4.9630678943640705,
+          "close": 862.0
         }
       ]
     },
@@ -2022,20 +2022,11 @@
       "theme": "網通",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 3,
-      "quadrant": "量縮＋法人資金流出",
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -232710,
-          "volume_change_pct": 18.331413556334965,
-          "close": 216.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -2053,6 +2044,15 @@
           "institutional_net": -364719,
           "volume_change_pct": -22.489423440335642,
           "close": 208.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 2784976,
+          "volume_change_pct": -54.019085985455376,
+          "close": 220.5
         }
       ]
     },
@@ -2063,20 +2063,11 @@
       "theme": "電源",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量增＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -275094,
-          "volume_change_pct": 124.70796723691203,
-          "close": 50.4
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2094,6 +2085,15 @@
           "institutional_net": -30000,
           "volume_change_pct": -18.57477441090708,
           "close": 50.6
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量增＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 254841,
+          "volume_change_pct": 291.4214118390747,
+          "close": 55.6
         }
       ]
     },
@@ -2105,19 +2105,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_streak": 3,
+      "quadrant": "量縮＋法人資金流出",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 677128,
-          "volume_change_pct": 13.049781662428718,
-          "close": 1040.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2135,6 +2126,15 @@
           "institutional_net": -192785,
           "volume_change_pct": 33.48676926532181,
           "close": 1095.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -124143,
+          "volume_change_pct": -30.825459092989515,
+          "close": 1200.0
         }
       ]
     },
@@ -2146,19 +2146,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 4,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 3,
+      "flow_streak": 5,
+      "quadrant": "量縮＋法人資金流出",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -13116,
-          "volume_change_pct": 43.477192695110965,
-          "close": 212.5
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2176,6 +2167,15 @@
           "institutional_net": -710127,
           "volume_change_pct": 131.78075930704017,
           "close": 231.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -133244,
+          "volume_change_pct": -56.98904553472433,
+          "close": 254.5
         }
       ]
     },
@@ -2184,22 +2184,13 @@
       "name": "環球晶",
       "market": "TPEx",
       "theme": "半導體材料",
-      "selected_today": true,
-      "selected_streak": 2,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 5,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 4,
+      "selected_today": false,
+      "selected_streak": 0,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -893033,
-          "volume_change_pct": 30.233455527686658,
-          "close": 562.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -2217,6 +2208,15 @@
           "institutional_net": -2539463,
           "volume_change_pct": 85.07296424195165,
           "close": 565.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 2156147,
+          "volume_change_pct": -49.67497291440953,
+          "close": 602.0
         }
       ]
     },
@@ -2228,19 +2228,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "OUTFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流出",
-      "quadrant_streak": 2,
+      "flow_streak": 3,
+      "quadrant": "量縮＋法人資金流出",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 36755,
-          "volume_change_pct": -32.92383292383292,
-          "close": 2605.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2258,6 +2249,15 @@
           "institutional_net": -36063,
           "volume_change_pct": 42.971887550200805,
           "close": 2700.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流出",
+          "institutional_direction": "OUTFLOW",
+          "institutional_net": -111736,
+          "volume_change_pct": -32.58426966292135,
+          "close": 2820.0
         }
       ]
     },
@@ -2269,19 +2269,10 @@
       "selected_today": false,
       "selected_streak": 0,
       "flow_direction": "INFLOW",
-      "flow_streak": 2,
-      "quadrant": "量增＋法人資金流入",
+      "flow_streak": 3,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -43365,
-          "volume_change_pct": 114.40677922988365,
-          "close": 551.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2299,6 +2290,15 @@
           "institutional_net": 14808,
           "volume_change_pct": 1.2635185631813206,
           "close": 550.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 45885,
+          "volume_change_pct": -33.053791385087564,
+          "close": 590.0
         }
       ]
     },
@@ -2309,20 +2309,11 @@
       "theme": "AI伺服器/ODM",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 3,
-      "quadrant": "量縮＋法人資金流出",
-      "quadrant_streak": 3,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
+      "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -468909,
-          "volume_change_pct": -8.125087566369038,
-          "close": 1735.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2340,6 +2331,15 @@
           "institutional_net": -231763,
           "volume_change_pct": -0.0623006000495141,
           "close": 1555.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 378585,
+          "volume_change_pct": -48.203486026902134,
+          "close": 1640.0
         }
       ]
     },
@@ -2349,21 +2349,12 @@
       "market": "TWSE",
       "theme": "晶圓代工/記憶體",
       "selected_today": true,
-      "selected_streak": 6,
-      "flow_direction": "OUTFLOW",
+      "selected_streak": 7,
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 11241847,
-          "volume_change_pct": 52.41341169520706,
-          "close": 53.7
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -2381,6 +2372,15 @@
           "institutional_net": -13239140,
           "volume_change_pct": -32.0061518974168,
           "close": 52.8
+        },
+        {
+          "date": "20261203",
+          "selected": true,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 12424100,
+          "volume_change_pct": -31.495741230084274,
+          "close": 54.8
         }
       ]
     },
@@ -2389,22 +2389,13 @@
       "name": "南電",
       "market": "TWSE",
       "theme": "載板",
-      "selected_today": true,
-      "selected_streak": 5,
-      "flow_direction": "OUTFLOW",
-      "flow_streak": 3,
-      "quadrant": "量增＋法人資金流出",
+      "selected_today": false,
+      "selected_streak": 0,
+      "flow_direction": "INFLOW",
+      "flow_streak": 1,
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量增＋法人資金流出",
-          "institutional_direction": "OUTFLOW",
-          "institutional_net": -1700469,
-          "volume_change_pct": 101.00299272159563,
-          "close": 747.0
-        },
         {
           "date": "20261201",
           "selected": true,
@@ -2422,6 +2413,15 @@
           "institutional_net": -2862435,
           "volume_change_pct": 10.625802694323294,
           "close": 733.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 526603,
+          "volume_change_pct": -34.84463052345106,
+          "close": 787.0
         }
       ]
     },
@@ -2432,20 +2432,11 @@
       "theme": "伺服器機殼",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": false,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 47313,
-          "volume_change_pct": -8.23688316282164,
-          "close": 492.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2463,6 +2454,15 @@
           "institutional_net": -230778,
           "volume_change_pct": -5.309799558990047,
           "close": 491.5
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 274961,
+          "volume_change_pct": -4.9270865457841095,
+          "close": 512.0
         }
       ]
     },
@@ -2473,20 +2473,11 @@
       "theme": "儲存控制IC",
       "selected_today": false,
       "selected_streak": 0,
-      "flow_direction": "OUTFLOW",
+      "flow_direction": "INFLOW",
       "flow_streak": 1,
-      "quadrant": "量縮＋法人資金流出",
+      "quadrant": "量縮＋法人資金流入",
       "quadrant_streak": 1,
       "last_3": [
-        {
-          "date": "20261130",
-          "selected": true,
-          "quadrant": "量縮＋法人資金流入",
-          "institutional_direction": "INFLOW",
-          "institutional_net": 1172455,
-          "volume_change_pct": -34.442134442134446,
-          "close": 1735.0
-        },
         {
           "date": "20261201",
           "selected": false,
@@ -2504,6 +2495,15 @@
           "institutional_net": -90478,
           "volume_change_pct": -41.23090481786134,
           "close": 1770.0
+        },
+        {
+          "date": "20261203",
+          "selected": false,
+          "quadrant": "量縮＋法人資金流入",
+          "institutional_direction": "INFLOW",
+          "institutional_net": 74039,
+          "volume_change_pct": -42.31442139465133,
+          "close": 1835.0
         }
       ]
     }

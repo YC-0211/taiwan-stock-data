@@ -2683,17 +2683,16 @@
         "latest_date_roc": "115/12/07",
         "previous_date": "20261204",
         "latest_date": "20261207",
-        "previous_volume": 3187,
-        "latest_volume": 1908,
+        "previous_volume": 3187000,
+        "latest_volume": 1908000,
         "previous_close": 303.0,
         "latest_close": 273.0,
-        "unit": "lots",
+        "unit": "shares",
         "change_pct": -40.13178537809853,
         "direction": "decrease",
         "source": "TPEx",
         "notes": [
-          "以上資料不含上櫃股票鉅額交易",
-          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+          "TPEx official monthly HTML historical quote; previous-day published TPEx lots normalized to shares."
         ]
       },
       "normalized_date": "20261207",

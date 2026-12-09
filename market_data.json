@@ -1,6 +1,6 @@
 {
   "model_version": "V1.1",
-  "generated_at": "2026-12-09T12:59:43+08:00",
+  "generated_at": "2026-12-09T14:07:15+08:00",
   "target_date": "20261208",
   "universe_version": "2026-10-01",
   "universe_description": "AI投資模型 V1.1 科技/AI 固定候選池。母體固定，四象限每日依官方資料更新；selected_20 僅為研究樣本，不代表投資優劣或買賣建議。",
@@ -2984,16 +2984,17 @@
         "latest_date_roc": "115/12/08",
         "previous_date": "20261207",
         "latest_date": "20261208",
-        "previous_volume": 485000,
-        "latest_volume": 1213000,
+        "previous_volume": 485,
+        "latest_volume": 1213,
         "previous_close": 4460.0,
         "latest_close": 4225.0,
-        "unit": "shares",
+        "unit": "lots",
         "change_pct": 150.10309278350516,
         "direction": "increase",
         "source": "TPEx",
         "notes": [
-          "TPEx official monthly HTML historical quote; previous-day published TPEx lots normalized to shares."
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
         ]
       },
       "normalized_date": "20261208",

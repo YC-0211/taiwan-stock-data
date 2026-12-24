@@ -1,0 +1,3303 @@
+{
+  "model_version": "V1.1",
+  "target_date": "20261224",
+  "universe_version": "2026-10-01",
+  "universe_description": "AI投資模型 V1.1 科技/AI 固定候選池。母體固定，四象限每日依官方資料更新；selected_20 僅為研究樣本，不代表投資優劣或買賣建議。",
+  "universe_size": 61,
+  "selection_rule": "每象限最多5檔；象限內依法人合計買賣超絕對值、成交量變化率絕對值、股票代號建立可重現順序；僅為研究樣本順序，非投資優劣排名。",
+  "selected_20_count": 20,
+  "selected_20": [
+    {
+      "code": "8046",
+      "name": "南電",
+      "market": "TWSE",
+      "theme": "載板",
+      "quadrant": "量增＋法人資金流入",
+      "institutional_net": 2190840,
+      "volume_change_pct": 109.28493108965682,
+      "target_date": "20261224"
+    },
+    {
+      "code": "6669",
+      "name": "緯穎",
+      "market": "TWSE",
+      "theme": "AI伺服器/ODM",
+      "quadrant": "量增＋法人資金流入",
+      "institutional_net": 2109831,
+      "volume_change_pct": 5.389986201263808,
+      "target_date": "20261224"
+    },
+    {
+      "code": "3037",
+      "name": "欣興",
+      "market": "TWSE",
+      "theme": "PCB/載板",
+      "quadrant": "量增＋法人資金流入",
+      "institutional_net": 856703,
+      "volume_change_pct": 0.9173224287825077,
+      "target_date": "20261224"
+    },
+    {
+      "code": "3017",
+      "name": "奇鋐",
+      "market": "TWSE",
+      "theme": "散熱",
+      "quadrant": "量增＋法人資金流入",
+      "institutional_net": 608953,
+      "volume_change_pct": 16.149582796038796,
+      "target_date": "20261224"
+    },
+    {
+      "code": "4979",
+      "name": "華星光",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "quadrant": "量增＋法人資金流入",
+      "institutional_net": 246564,
+      "volume_change_pct": 12.161360490409322,
+      "target_date": "20261224"
+    },
+    {
+      "code": "6213",
+      "name": "聯茂",
+      "market": "TWSE",
+      "theme": "CCL",
+      "quadrant": "量增＋法人資金流出",
+      "institutional_net": -1952731,
+      "volume_change_pct": 8.375476137744432,
+      "target_date": "20261224"
+    },
+    {
+      "code": "3081",
+      "name": "聯亞",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "quadrant": "量增＋法人資金流出",
+      "institutional_net": -615957,
+      "volume_change_pct": 65.12672441450111,
+      "target_date": "20261224"
+    },
+    {
+      "code": "6274",
+      "name": "台燿",
+      "market": "TPEx",
+      "theme": "CCL/高速材料",
+      "quadrant": "量增＋法人資金流出",
+      "institutional_net": -339687,
+      "volume_change_pct": 64.01006711409396,
+      "target_date": "20261224"
+    },
+    {
+      "code": "3363",
+      "name": "上詮",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "quadrant": "量增＋法人資金流出",
+      "institutional_net": -301454,
+      "volume_change_pct": 91.30752373995617,
+      "target_date": "20261224"
+    },
+    {
+      "code": "3034",
+      "name": "聯詠",
+      "market": "TWSE",
+      "theme": "IC設計",
+      "quadrant": "量增＋法人資金流出",
+      "institutional_net": -92545,
+      "volume_change_pct": 13.45030906839282,
+      "target_date": "20261224"
+    },
+    {
+      "code": "6770",
+      "name": "力積電",
+      "market": "TWSE",
+      "theme": "晶圓代工/記憶體",
+      "quadrant": "量縮＋法人資金流出",
+      "institutional_net": -9205342,
+      "volume_change_pct": -41.544319210646805,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2408",
+      "name": "南亞科",
+      "market": "TWSE",
+      "theme": "記憶體",
+      "quadrant": "量縮＋法人資金流出",
+      "institutional_net": -5055838,
+      "volume_change_pct": -0.749244308941388,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2344",
+      "name": "華邦電",
+      "market": "TWSE",
+      "theme": "記憶體",
+      "quadrant": "量縮＋法人資金流出",
+      "institutional_net": -3813799,
+      "volume_change_pct": -2.5067887806452194,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2303",
+      "name": "聯電",
+      "market": "TWSE",
+      "theme": "晶圓代工",
+      "quadrant": "量縮＋法人資金流出",
+      "institutional_net": -2366222,
+      "volume_change_pct": -20.329812497394606,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2324",
+      "name": "仁寶",
+      "market": "TWSE",
+      "theme": "ODM",
+      "quadrant": "量縮＋法人資金流出",
+      "institutional_net": -1321991,
+      "volume_change_pct": -28.004099139741367,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2382",
+      "name": "廣達",
+      "market": "TWSE",
+      "theme": "AI伺服器/ODM",
+      "quadrant": "量縮＋法人資金流入",
+      "institutional_net": 7645779,
+      "volume_change_pct": -14.202259928368644,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2317",
+      "name": "鴻海",
+      "market": "TWSE",
+      "theme": "AI伺服器/電子製造",
+      "quadrant": "量縮＋法人資金流入",
+      "institutional_net": 6246045,
+      "volume_change_pct": -16.57246969904009,
+      "target_date": "20261224"
+    },
+    {
+      "code": "2330",
+      "name": "台積電",
+      "market": "TWSE",
+      "theme": "晶圓代工/AI晶片",
+      "quadrant": "量縮＋法人資金流入",
+      "institutional_net": 3801919,
+      "volume_change_pct": -42.80853862703077,
+      "target_date": "20261224"
+    },
+    {
+      "code": "5388",
+      "name": "中磊",
+      "market": "TWSE",
+      "theme": "網通",
+      "quadrant": "量縮＋法人資金流入",
+      "institutional_net": 3255375,
+      "volume_change_pct": -23.16793710360946,
+      "target_date": "20261224"
+    },
+    {
+      "code": "3481",
+      "name": "群創",
+      "market": "TWSE",
+      "theme": "顯示/先進封裝相關",
+      "quadrant": "量縮＋法人資金流入",
+      "institutional_net": 2945834,
+      "volume_change_pct": -5.63508698421904,
+      "target_date": "20261224"
+    }
+  ],
+  "selected_by_quadrant": {
+    "量增＋法人資金流入": [
+      {
+        "code": "8046",
+        "name": "南電",
+        "market": "TWSE",
+        "theme": "載板",
+        "quadrant": "量增＋法人資金流入",
+        "institutional_net": 2190840,
+        "volume_change_pct": 109.28493108965682,
+        "target_date": "20261224"
+      },
+      {
+        "code": "6669",
+        "name": "緯穎",
+        "market": "TWSE",
+        "theme": "AI伺服器/ODM",
+        "quadrant": "量增＋法人資金流入",
+        "institutional_net": 2109831,
+        "volume_change_pct": 5.389986201263808,
+        "target_date": "20261224"
+      },
+      {
+        "code": "3037",
+        "name": "欣興",
+        "market": "TWSE",
+        "theme": "PCB/載板",
+        "quadrant": "量增＋法人資金流入",
+        "institutional_net": 856703,
+        "volume_change_pct": 0.9173224287825077,
+        "target_date": "20261224"
+      },
+      {
+        "code": "3017",
+        "name": "奇鋐",
+        "market": "TWSE",
+        "theme": "散熱",
+        "quadrant": "量增＋法人資金流入",
+        "institutional_net": 608953,
+        "volume_change_pct": 16.149582796038796,
+        "target_date": "20261224"
+      },
+      {
+        "code": "4979",
+        "name": "華星光",
+        "market": "TPEx",
+        "theme": "光通訊",
+        "quadrant": "量增＋法人資金流入",
+        "institutional_net": 246564,
+        "volume_change_pct": 12.161360490409322,
+        "target_date": "20261224"
+      }
+    ],
+    "量增＋法人資金流出": [
+      {
+        "code": "6213",
+        "name": "聯茂",
+        "market": "TWSE",
+        "theme": "CCL",
+        "quadrant": "量增＋法人資金流出",
+        "institutional_net": -1952731,
+        "volume_change_pct": 8.375476137744432,
+        "target_date": "20261224"
+      },
+      {
+        "code": "3081",
+        "name": "聯亞",
+        "market": "TPEx",
+        "theme": "光通訊",
+        "quadrant": "量增＋法人資金流出",
+        "institutional_net": -615957,
+        "volume_change_pct": 65.12672441450111,
+        "target_date": "20261224"
+      },
+      {
+        "code": "6274",
+        "name": "台燿",
+        "market": "TPEx",
+        "theme": "CCL/高速材料",
+        "quadrant": "量增＋法人資金流出",
+        "institutional_net": -339687,
+        "volume_change_pct": 64.01006711409396,
+        "target_date": "20261224"
+      },
+      {
+        "code": "3363",
+        "name": "上詮",
+        "market": "TPEx",
+        "theme": "光通訊",
+        "quadrant": "量增＋法人資金流出",
+        "institutional_net": -301454,
+        "volume_change_pct": 91.30752373995617,
+        "target_date": "20261224"
+      },
+      {
+        "code": "3034",
+        "name": "聯詠",
+        "market": "TWSE",
+        "theme": "IC設計",
+        "quadrant": "量增＋法人資金流出",
+        "institutional_net": -92545,
+        "volume_change_pct": 13.45030906839282,
+        "target_date": "20261224"
+      }
+    ],
+    "量縮＋法人資金流出": [
+      {
+        "code": "6770",
+        "name": "力積電",
+        "market": "TWSE",
+        "theme": "晶圓代工/記憶體",
+        "quadrant": "量縮＋法人資金流出",
+        "institutional_net": -9205342,
+        "volume_change_pct": -41.544319210646805,
+        "target_date": "20261224"
+      },
+      {
+        "code": "2408",
+        "name": "南亞科",
+        "market": "TWSE",
+        "theme": "記憶體",
+        "quadrant": "量縮＋法人資金流出",
+        "institutional_net": -5055838,
+        "volume_change_pct": -0.749244308941388,
+        "target_date": "20261224"
+      },
+      {
+        "code": "2344",
+        "name": "華邦電",
+        "market": "TWSE",
+        "theme": "記憶體",
+        "quadrant": "量縮＋法人資金流出",
+        "institutional_net": -3813799,
+        "volume_change_pct": -2.5067887806452194,
+        "target_date": "20261224"
+      },
+      {
+        "code": "2303",
+        "name": "聯電",
+        "market": "TWSE",
+        "theme": "晶圓代工",
+        "quadrant": "量縮＋法人資金流出",
+        "institutional_net": -2366222,
+        "volume_change_pct": -20.329812497394606,
+        "target_date": "20261224"
+      },
+      {
+        "code": "2324",
+        "name": "仁寶",
+        "market": "TWSE",
+        "theme": "ODM",
+        "quadrant": "量縮＋法人資金流出",
+        "institutional_net": -1321991,
+        "volume_change_pct": -28.004099139741367,
+        "target_date": "20261224"
+      }
+    ],
+    "量縮＋法人資金流入": [
+      {
+        "code": "2382",
+        "name": "廣達",
+        "market": "TWSE",
+        "theme": "AI伺服器/ODM",
+        "quadrant": "量縮＋法人資金流入",
+        "institutional_net": 7645779,
+        "volume_change_pct": -14.202259928368644,
+        "target_date": "20261224"
+      },
+      {
+        "code": "2317",
+        "name": "鴻海",
+        "market": "TWSE",
+        "theme": "AI伺服器/電子製造",
+        "quadrant": "量縮＋法人資金流入",
+        "institutional_net": 6246045,
+        "volume_change_pct": -16.57246969904009,
+        "target_date": "20261224"
+      },
+      {
+        "code": "2330",
+        "name": "台積電",
+        "market": "TWSE",
+        "theme": "晶圓代工/AI晶片",
+        "quadrant": "量縮＋法人資金流入",
+        "institutional_net": 3801919,
+        "volume_change_pct": -42.80853862703077,
+        "target_date": "20261224"
+      },
+      {
+        "code": "5388",
+        "name": "中磊",
+        "market": "TWSE",
+        "theme": "網通",
+        "quadrant": "量縮＋法人資金流入",
+        "institutional_net": 3255375,
+        "volume_change_pct": -23.16793710360946,
+        "target_date": "20261224"
+      },
+      {
+        "code": "3481",
+        "name": "群創",
+        "market": "TWSE",
+        "theme": "顯示/先進封裝相關",
+        "quadrant": "量縮＋法人資金流入",
+        "institutional_net": 2945834,
+        "volume_change_pct": -5.63508698421904,
+        "target_date": "20261224"
+      }
+    ]
+  },
+  "stocks": {
+    "2382": {
+      "name": "廣達",
+      "market": "TWSE",
+      "theme": "AI伺服器/ODM",
+      "date": "20261224",
+      "foreign": {
+        "buy": 2763554,
+        "sell": 8223575,
+        "net": -5460021
+      },
+      "trust": {
+        "buy": 13254244,
+        "sell": 8000,
+        "net": 13246244
+      },
+      "dealer": {
+        "net": -140444
+      },
+      "institutional_net": 7645779,
+      "institutional_reconciliation": {
+        "component_sum": 7645779,
+        "official_total": 7645779,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 21389793,
+        "latest_volume": 18351959,
+        "previous_close": 289.5,
+        "latest_close": 296.0,
+        "unit": "shares",
+        "change_pct": -14.202259928368644,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2317": {
+      "name": "鴻海",
+      "market": "TWSE",
+      "theme": "AI伺服器/電子製造",
+      "date": "20261224",
+      "foreign": {
+        "buy": 6353157,
+        "sell": 13376579,
+        "net": -7023422
+      },
+      "trust": {
+        "buy": 12552779,
+        "sell": 25000,
+        "net": 12527779
+      },
+      "dealer": {
+        "net": 741688
+      },
+      "institutional_net": 6246045,
+      "institutional_reconciliation": {
+        "component_sum": 6246045,
+        "official_total": 6246045,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 29075069,
+        "latest_volume": 24256612,
+        "previous_close": 219.5,
+        "latest_close": 225.0,
+        "unit": "shares",
+        "change_pct": -16.57246969904009,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2330": {
+      "name": "台積電",
+      "market": "TWSE",
+      "theme": "晶圓代工/AI晶片",
+      "date": "20261224",
+      "foreign": {
+        "buy": 10569896,
+        "sell": 7555215,
+        "net": 3014681
+      },
+      "trust": {
+        "buy": 185312,
+        "sell": 51000,
+        "net": 134312
+      },
+      "dealer": {
+        "net": 652926
+      },
+      "institutional_net": 3801919,
+      "institutional_reconciliation": {
+        "component_sum": 3801919,
+        "official_total": 3801919,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 26016548,
+        "latest_volume": 14879244,
+        "previous_close": 2065.0,
+        "latest_close": 2120.0,
+        "unit": "shares",
+        "change_pct": -42.80853862703077,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "5388": {
+      "name": "中磊",
+      "market": "TWSE",
+      "theme": "網通",
+      "date": "20261224",
+      "foreign": {
+        "buy": 24899179,
+        "sell": 21858093,
+        "net": 3041086
+      },
+      "trust": {
+        "buy": 230000,
+        "sell": 0,
+        "net": 230000
+      },
+      "dealer": {
+        "net": -15711
+      },
+      "institutional_net": 3255375,
+      "institutional_reconciliation": {
+        "component_sum": 3255375,
+        "official_total": 3255375,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 100928399,
+        "latest_volume": 77545371,
+        "previous_close": 102.0,
+        "latest_close": 109.5,
+        "unit": "shares",
+        "change_pct": -23.16793710360946,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3481": {
+      "name": "群創",
+      "market": "TWSE",
+      "theme": "顯示/先進封裝相關",
+      "date": "20261224",
+      "foreign": {
+        "buy": 23509261,
+        "sell": 21243019,
+        "net": 2266242
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 679592
+      },
+      "institutional_net": 2945834,
+      "institutional_reconciliation": {
+        "component_sum": 2945834,
+        "official_total": 2945834,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 64363514,
+        "latest_volume": 60736574,
+        "previous_close": 30.7,
+        "latest_close": 30.4,
+        "unit": "shares",
+        "change_pct": -5.63508698421904,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "8046": {
+      "name": "南電",
+      "market": "TWSE",
+      "theme": "載板",
+      "date": "20261224",
+      "foreign": {
+        "buy": 11425057,
+        "sell": 7168825,
+        "net": 4256232
+      },
+      "trust": {
+        "buy": 467,
+        "sell": 2177000,
+        "net": -2176533
+      },
+      "dealer": {
+        "net": 111141
+      },
+      "institutional_net": 2190840,
+      "institutional_reconciliation": {
+        "component_sum": 2190840,
+        "official_total": 2190840,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 10802805,
+        "latest_volume": 22608643,
+        "previous_close": 445.0,
+        "latest_close": 459.5,
+        "unit": "shares",
+        "change_pct": 109.28493108965682,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "6669": {
+      "name": "緯穎",
+      "market": "TWSE",
+      "theme": "AI伺服器/ODM",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1373846,
+        "sell": 2947786,
+        "net": -1573940
+      },
+      "trust": {
+        "buy": 3923578,
+        "sell": 1000,
+        "net": 3922578
+      },
+      "dealer": {
+        "net": -238807
+      },
+      "institutional_net": 2109831,
+      "institutional_reconciliation": {
+        "component_sum": 2109831,
+        "official_total": 2109831,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 6675249,
+        "latest_volume": 7035044,
+        "previous_close": 1545.0,
+        "latest_close": 1675.0,
+        "unit": "shares",
+        "change_pct": 5.389986201263808,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "3596": {
+      "name": "智易",
+      "market": "TWSE",
+      "theme": "網通",
+      "date": "20261224",
+      "foreign": {
+        "buy": 5799150,
+        "sell": 5153011,
+        "net": 646139
+      },
+      "trust": {
+        "buy": 1050000,
+        "sell": 0,
+        "net": 1050000
+      },
+      "dealer": {
+        "net": 31178
+      },
+      "institutional_net": 1727317,
+      "institutional_reconciliation": {
+        "component_sum": 1727317,
+        "official_total": 1727317,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 25211500,
+        "latest_volume": 16781862,
+        "previous_close": 208.0,
+        "latest_close": 208.0,
+        "unit": "shares",
+        "change_pct": -33.43568609563097,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2308": {
+      "name": "台達電",
+      "market": "TWSE",
+      "theme": "電源/資料中心",
+      "date": "20261224",
+      "foreign": {
+        "buy": 5160615,
+        "sell": 4298744,
+        "net": 861871
+      },
+      "trust": {
+        "buy": 157602,
+        "sell": 265000,
+        "net": -107398
+      },
+      "dealer": {
+        "net": 130283
+      },
+      "institutional_net": 884756,
+      "institutional_reconciliation": {
+        "component_sum": 884756,
+        "official_total": 884756,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 11587980,
+        "latest_volume": 9403400,
+        "previous_close": 990.0,
+        "latest_close": 1035.0,
+        "unit": "shares",
+        "change_pct": -18.852120904592518,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3037": {
+      "name": "欣興",
+      "market": "TWSE",
+      "theme": "PCB/載板",
+      "date": "20261224",
+      "foreign": {
+        "buy": 12843134,
+        "sell": 11123817,
+        "net": 1719317
+      },
+      "trust": {
+        "buy": 72564,
+        "sell": 1160000,
+        "net": -1087436
+      },
+      "dealer": {
+        "net": 224822
+      },
+      "institutional_net": 856703,
+      "institutional_reconciliation": {
+        "component_sum": 856703,
+        "official_total": 856703,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 31429080,
+        "latest_volume": 31717386,
+        "previous_close": 532.0,
+        "latest_close": 561.0,
+        "unit": "shares",
+        "change_pct": 0.9173224287825077,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "3711": {
+      "name": "日月光投控",
+      "market": "TWSE",
+      "theme": "封裝測試",
+      "date": "20261224",
+      "foreign": {
+        "buy": 8756641,
+        "sell": 5290542,
+        "net": 3466099
+      },
+      "trust": {
+        "buy": 308200,
+        "sell": 2903000,
+        "net": -2594800
+      },
+      "dealer": {
+        "net": -74677
+      },
+      "institutional_net": 796622,
+      "institutional_reconciliation": {
+        "component_sum": 796622,
+        "official_total": 796622,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 16132671,
+        "latest_volume": 14583537,
+        "previous_close": 496.5,
+        "latest_close": 508.0,
+        "unit": "shares",
+        "change_pct": -9.60246446481181,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "4938": {
+      "name": "和碩",
+      "market": "TWSE",
+      "theme": "ODM",
+      "date": "20261224",
+      "foreign": {
+        "buy": 2609272,
+        "sell": 1176211,
+        "net": 1433061
+      },
+      "trust": {
+        "buy": 200000,
+        "sell": 1041000,
+        "net": -841000
+      },
+      "dealer": {
+        "net": 59192
+      },
+      "institutional_net": 651253,
+      "institutional_reconciliation": {
+        "component_sum": 651253,
+        "official_total": 651253,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 3562531,
+        "latest_volume": 3134904,
+        "previous_close": 83.1,
+        "latest_close": 83.8,
+        "unit": "shares",
+        "change_pct": -12.003460461115989,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2345": {
+      "name": "智邦",
+      "market": "TWSE",
+      "theme": "網通/AI資料中心",
+      "date": "20261224",
+      "foreign": {
+        "buy": 2325262,
+        "sell": 1808621,
+        "net": 516641
+      },
+      "trust": {
+        "buy": 110645,
+        "sell": 7000,
+        "net": 103645
+      },
+      "dealer": {
+        "net": 29604
+      },
+      "institutional_net": 649890,
+      "institutional_reconciliation": {
+        "component_sum": 649890,
+        "official_total": 649890,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 7176729,
+        "latest_volume": 4708925,
+        "previous_close": 1495.0,
+        "latest_close": 1590.0,
+        "unit": "shares",
+        "change_pct": -34.38619460202552,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3017": {
+      "name": "奇鋐",
+      "market": "TWSE",
+      "theme": "散熱",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1822827,
+        "sell": 1276271,
+        "net": 546556
+      },
+      "trust": {
+        "buy": 115000,
+        "sell": 54000,
+        "net": 61000
+      },
+      "dealer": {
+        "net": 1397
+      },
+      "institutional_net": 608953,
+      "institutional_reconciliation": {
+        "component_sum": 608953,
+        "official_total": 608953,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 2784010,
+        "latest_volume": 3233616,
+        "previous_close": 2115.0,
+        "latest_close": 2325.0,
+        "unit": "shares",
+        "change_pct": 16.149582796038796,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "2379": {
+      "name": "瑞昱",
+      "market": "TWSE",
+      "theme": "IC設計/網通",
+      "date": "20261224",
+      "foreign": {
+        "buy": 4384484,
+        "sell": 2325633,
+        "net": 2058851
+      },
+      "trust": {
+        "buy": 972000,
+        "sell": 2627000,
+        "net": -1655000
+      },
+      "dealer": {
+        "net": 170728
+      },
+      "institutional_net": 574579,
+      "institutional_reconciliation": {
+        "component_sum": 574579,
+        "official_total": 574579,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 11763530,
+        "latest_volume": 7325040,
+        "previous_close": 856.0,
+        "latest_close": 830.0,
+        "unit": "shares",
+        "change_pct": -37.730936207073896,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "6209": {
+      "name": "今國光",
+      "market": "TWSE",
+      "theme": "光學/機器視覺",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1125340,
+        "sell": 754134,
+        "net": 371206
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 3896
+      },
+      "institutional_net": 375102,
+      "institutional_reconciliation": {
+        "component_sum": 375102,
+        "official_total": 375102,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 2600220,
+        "latest_volume": 2343852,
+        "previous_close": 45.1,
+        "latest_close": 47.35,
+        "unit": "shares",
+        "change_pct": -9.859473429171373,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2356": {
+      "name": "英業達",
+      "market": "TWSE",
+      "theme": "伺服器/ODM",
+      "date": "20261224",
+      "foreign": {
+        "buy": 3510289,
+        "sell": 1499949,
+        "net": 2010340
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 1755000,
+        "net": -1755000
+      },
+      "dealer": {
+        "net": 100700
+      },
+      "institutional_net": 356040,
+      "institutional_reconciliation": {
+        "component_sum": 356040,
+        "official_total": 356040,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 7075580,
+        "latest_volume": 4795767,
+        "previous_close": 39.8,
+        "latest_close": 40.0,
+        "unit": "shares",
+        "change_pct": -32.220863872643655,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2368": {
+      "name": "金像電",
+      "market": "TWSE",
+      "theme": "PCB/AI伺服器",
+      "date": "20261224",
+      "foreign": {
+        "buy": 3681161,
+        "sell": 3218966,
+        "net": 462195
+      },
+      "trust": {
+        "buy": 164667,
+        "sell": 328000,
+        "net": -163333
+      },
+      "dealer": {
+        "net": 44247
+      },
+      "institutional_net": 343109,
+      "institutional_reconciliation": {
+        "component_sum": 343109,
+        "official_total": 343109,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 10072171,
+        "latest_volume": 9143557,
+        "previous_close": 587.0,
+        "latest_close": 612.0,
+        "unit": "shares",
+        "change_pct": -9.219601216063545,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "5269": {
+      "name": "祥碩",
+      "market": "TWSE",
+      "theme": "高速傳輸IC",
+      "date": "20261224",
+      "foreign": {
+        "buy": 274375,
+        "sell": 373185,
+        "net": -98810
+      },
+      "trust": {
+        "buy": 512000,
+        "sell": 0,
+        "net": 512000
+      },
+      "dealer": {
+        "net": -135391
+      },
+      "institutional_net": 277799,
+      "institutional_reconciliation": {
+        "component_sum": 277799,
+        "official_total": 277799,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1622750,
+        "latest_volume": 1395344,
+        "previous_close": 1370.0,
+        "latest_close": 1345.0,
+        "unit": "shares",
+        "change_pct": -14.01361885687875,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3533": {
+      "name": "嘉澤",
+      "market": "TWSE",
+      "theme": "高速連接器",
+      "date": "20261224",
+      "foreign": {
+        "buy": 457882,
+        "sell": 212595,
+        "net": 245287
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 5267
+      },
+      "institutional_net": 250554,
+      "institutional_reconciliation": {
+        "component_sum": 250554,
+        "official_total": 250554,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 918597,
+        "latest_volume": 694065,
+        "previous_close": 1775.0,
+        "latest_close": 1770.0,
+        "unit": "shares",
+        "change_pct": -24.44292763856185,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3665": {
+      "name": "貿聯-KY",
+      "market": "TWSE",
+      "theme": "高速傳輸/連接器",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1877364,
+        "sell": 893301,
+        "net": 984063
+      },
+      "trust": {
+        "buy": 341,
+        "sell": 795158,
+        "net": -794817
+      },
+      "dealer": {
+        "net": 6823
+      },
+      "institutional_net": 196069,
+      "institutional_reconciliation": {
+        "component_sum": 196069,
+        "official_total": 196069,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 3413029,
+        "latest_volume": 2864024,
+        "previous_close": 1145.0,
+        "latest_close": 1150.0,
+        "unit": "shares",
+        "change_pct": -16.0855650508683,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2421": {
+      "name": "建準",
+      "market": "TWSE",
+      "theme": "散熱",
+      "date": "20261224",
+      "foreign": {
+        "buy": 299718,
+        "sell": 113372,
+        "net": 186346
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 1000,
+        "net": -1000
+      },
+      "dealer": {
+        "net": 4556
+      },
+      "institutional_net": 189902,
+      "institutional_reconciliation": {
+        "component_sum": 189902,
+        "official_total": 189902,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 779245,
+        "latest_volume": 470215,
+        "previous_close": 119.5,
+        "latest_close": 122.0,
+        "unit": "shares",
+        "change_pct": -39.657617309061976,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2454": {
+      "name": "聯發科",
+      "market": "TWSE",
+      "theme": "IC設計/AI邊緣運算",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1888660,
+        "sell": 1389111,
+        "net": 499549
+      },
+      "trust": {
+        "buy": 10746,
+        "sell": 525000,
+        "net": -514254
+      },
+      "dealer": {
+        "net": 187200
+      },
+      "institutional_net": 172495,
+      "institutional_reconciliation": {
+        "component_sum": 172495,
+        "official_total": 172495,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 8788093,
+        "latest_volume": 5132744,
+        "previous_close": 3510.0,
+        "latest_close": 3515.0,
+        "unit": "shares",
+        "change_pct": -41.594336791838685,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "8210": {
+      "name": "勤誠",
+      "market": "TWSE",
+      "theme": "伺服器機殼",
+      "date": "20261224",
+      "foreign": {
+        "buy": 347090,
+        "sell": 192958,
+        "net": 154132
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 3523
+      },
+      "institutional_net": 157655,
+      "institutional_reconciliation": {
+        "component_sum": 157655,
+        "official_total": 157655,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 582942,
+        "latest_volume": 558000,
+        "previous_close": 420.0,
+        "latest_close": 428.0,
+        "unit": "shares",
+        "change_pct": -4.278641785975279,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3013": {
+      "name": "晟銘電",
+      "market": "TWSE",
+      "theme": "伺服器機殼",
+      "date": "20261224",
+      "foreign": {
+        "buy": 330093,
+        "sell": 185000,
+        "net": 145093
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": -2000
+      },
+      "institutional_net": 143093,
+      "institutional_reconciliation": {
+        "component_sum": 143093,
+        "official_total": 143093,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 677735,
+        "latest_volume": 577946,
+        "previous_close": 62.1,
+        "latest_close": 64.0,
+        "unit": "shares",
+        "change_pct": -14.723896508222245,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3443": {
+      "name": "創意",
+      "market": "TWSE",
+      "theme": "ASIC/AI晶片",
+      "date": "20261224",
+      "foreign": {
+        "buy": 710231,
+        "sell": 671658,
+        "net": 38573
+      },
+      "trust": {
+        "buy": 74159,
+        "sell": 31000,
+        "net": 43159
+      },
+      "dealer": {
+        "net": -11902
+      },
+      "institutional_net": 69830,
+      "institutional_reconciliation": {
+        "component_sum": 69830,
+        "official_total": 69830,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 2179281,
+        "latest_volume": 1712756,
+        "previous_close": 6030.0,
+        "latest_close": 6445.0,
+        "unit": "shares",
+        "change_pct": -21.407289835500787,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "6442": {
+      "name": "光聖",
+      "market": "TWSE",
+      "theme": "光通訊",
+      "date": "20261224",
+      "foreign": {
+        "buy": 640028,
+        "sell": 515087,
+        "net": 124941
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 82000,
+        "net": -82000
+      },
+      "dealer": {
+        "net": -2110
+      },
+      "institutional_net": 40831,
+      "institutional_reconciliation": {
+        "component_sum": 40831,
+        "official_total": 40831,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1599693,
+        "latest_volume": 1465412,
+        "previous_close": 889.0,
+        "latest_close": 893.0,
+        "unit": "shares",
+        "change_pct": -8.394173131969696,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "2383": {
+      "name": "台光電",
+      "market": "TWSE",
+      "theme": "CCL/高速材料",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1525462,
+        "sell": 1416980,
+        "net": 108482
+      },
+      "trust": {
+        "buy": 139542,
+        "sell": 260000,
+        "net": -120458
+      },
+      "dealer": {
+        "net": 44631
+      },
+      "institutional_net": 32655,
+      "institutional_reconciliation": {
+        "component_sum": 32655,
+        "official_total": 32655,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 4313612,
+        "latest_volume": 3375172,
+        "previous_close": 3090.0,
+        "latest_close": 3250.0,
+        "unit": "shares",
+        "change_pct": -21.755317817179666,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3653": {
+      "name": "健策",
+      "market": "TWSE",
+      "theme": "散熱/伺服器零組件",
+      "date": "20261224",
+      "foreign": {
+        "buy": 347585,
+        "sell": 326038,
+        "net": 21547
+      },
+      "trust": {
+        "buy": 9000,
+        "sell": 15000,
+        "net": -6000
+      },
+      "dealer": {
+        "net": 10623
+      },
+      "institutional_net": 26170,
+      "institutional_reconciliation": {
+        "component_sum": 26170,
+        "official_total": 26170,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1261133,
+        "latest_volume": 847293,
+        "previous_close": 4480.0,
+        "latest_close": 4925.0,
+        "unit": "shares",
+        "change_pct": -32.81493704470504,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "6412": {
+      "name": "群電",
+      "market": "TWSE",
+      "theme": "電源",
+      "date": "20261224",
+      "foreign": {
+        "buy": 206619,
+        "sell": 222510,
+        "net": -15891
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 2925
+      },
+      "institutional_net": -12966,
+      "institutional_reconciliation": {
+        "component_sum": -12966,
+        "official_total": -12966,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1039823,
+        "latest_volume": 601756,
+        "previous_close": 54.2,
+        "latest_close": 54.1,
+        "unit": "shares",
+        "change_pct": -42.128996954289335,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "3583": {
+      "name": "辛耘",
+      "market": "TWSE",
+      "theme": "半導體設備",
+      "date": "20261224",
+      "foreign": {
+        "buy": 171004,
+        "sell": 216843,
+        "net": -45839
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": -1055
+      },
+      "institutional_net": -46894,
+      "institutional_reconciliation": {
+        "component_sum": -46894,
+        "official_total": -46894,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 646164,
+        "latest_volume": 398409,
+        "previous_close": 338.0,
+        "latest_close": 343.0,
+        "unit": "shares",
+        "change_pct": -38.342433190335576,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "3661": {
+      "name": "世芯-KY",
+      "market": "TWSE",
+      "theme": "ASIC/AI晶片",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1380771,
+        "sell": 1161052,
+        "net": 219719
+      },
+      "trust": {
+        "buy": 70000,
+        "sell": 333000,
+        "net": -263000
+      },
+      "dealer": {
+        "net": -14808
+      },
+      "institutional_net": -58089,
+      "institutional_reconciliation": {
+        "component_sum": -58089,
+        "official_total": -58089,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 3154084,
+        "latest_volume": 3637553,
+        "previous_close": 4200.0,
+        "latest_close": 4125.0,
+        "unit": "shares",
+        "change_pct": 15.328348896224696,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "6531": {
+      "name": "愛普*",
+      "market": "TWSE",
+      "theme": "記憶體/IP",
+      "date": "20261224",
+      "foreign": {
+        "buy": 557076,
+        "sell": 632553,
+        "net": -75477
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 7133
+      },
+      "institutional_net": -68344,
+      "institutional_reconciliation": {
+        "component_sum": -68344,
+        "official_total": -68344,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1720857,
+        "latest_volume": 1346214,
+        "previous_close": 422.0,
+        "latest_close": 422.5,
+        "unit": "shares",
+        "change_pct": -21.77072237844283,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "2301": {
+      "name": "光寶科",
+      "market": "TWSE",
+      "theme": "電源/伺服器",
+      "date": "20261224",
+      "foreign": {
+        "buy": 2633607,
+        "sell": 10335151,
+        "net": -7701544
+      },
+      "trust": {
+        "buy": 7357649,
+        "sell": 0,
+        "net": 7357649
+      },
+      "dealer": {
+        "net": 267619
+      },
+      "institutional_net": -76276,
+      "institutional_reconciliation": {
+        "component_sum": -76276,
+        "official_total": -76276,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 13110043,
+        "latest_volume": 17946371,
+        "previous_close": 201.0,
+        "latest_close": 215.0,
+        "unit": "shares",
+        "change_pct": 36.89025276271023,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "3034": {
+      "name": "聯詠",
+      "market": "TWSE",
+      "theme": "IC設計",
+      "date": "20261224",
+      "foreign": {
+        "buy": 686891,
+        "sell": 1216491,
+        "net": -529600
+      },
+      "trust": {
+        "buy": 706000,
+        "sell": 291000,
+        "net": 415000
+      },
+      "dealer": {
+        "net": 22055
+      },
+      "institutional_net": -92545,
+      "institutional_reconciliation": {
+        "component_sum": -92545,
+        "official_total": -92545,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1508404,
+        "latest_volume": 1711289,
+        "previous_close": 438.5,
+        "latest_close": 437.0,
+        "unit": "shares",
+        "change_pct": 13.45030906839282,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "3231": {
+      "name": "緯創",
+      "market": "TWSE",
+      "theme": "AI伺服器/ODM",
+      "date": "20261224",
+      "foreign": {
+        "buy": 5243888,
+        "sell": 6860577,
+        "net": -1616689
+      },
+      "trust": {
+        "buy": 3624075,
+        "sell": 9000,
+        "net": 3615075
+      },
+      "dealer": {
+        "net": -2095996
+      },
+      "institutional_net": -97610,
+      "institutional_reconciliation": {
+        "component_sum": -97610,
+        "official_total": -97610,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 16701837,
+        "latest_volume": 16131422,
+        "previous_close": 143.5,
+        "latest_close": 147.0,
+        "unit": "shares",
+        "change_pct": -3.4152830015045654,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "6451": {
+      "name": "訊芯-KY",
+      "market": "TWSE",
+      "theme": "高速傳輸/封裝",
+      "date": "20261224",
+      "foreign": {
+        "buy": 357354,
+        "sell": 459737,
+        "net": -102383
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": -2767
+      },
+      "institutional_net": -105150,
+      "institutional_reconciliation": {
+        "component_sum": -105150,
+        "official_total": -105150,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1220779,
+        "latest_volume": 914795,
+        "previous_close": 185.0,
+        "latest_close": 182.0,
+        "unit": "shares",
+        "change_pct": -25.064651341479493,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "6285": {
+      "name": "啟碁",
+      "market": "TWSE",
+      "theme": "網通",
+      "date": "20261224",
+      "foreign": {
+        "buy": 12156665,
+        "sell": 13869735,
+        "net": -1713070
+      },
+      "trust": {
+        "buy": 1488000,
+        "sell": 0,
+        "net": 1488000
+      },
+      "dealer": {
+        "net": -350537
+      },
+      "institutional_net": -575607,
+      "institutional_reconciliation": {
+        "component_sum": -575607,
+        "official_total": -575607,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 69739148,
+        "latest_volume": 43593188,
+        "previous_close": 282.0,
+        "latest_close": 278.5,
+        "unit": "shares",
+        "change_pct": -37.491080332670535,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "3035": {
+      "name": "智原",
+      "market": "TWSE",
+      "theme": "ASIC/IP",
+      "date": "20261224",
+      "foreign": {
+        "buy": 1274892,
+        "sell": 2142517,
+        "net": -867625
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "net": 54577
+      },
+      "institutional_net": -813048,
+      "institutional_reconciliation": {
+        "component_sum": -813048,
+        "official_total": -813048,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 6993012,
+        "latest_volume": 4330895,
+        "previous_close": 186.0,
+        "latest_close": 185.5,
+        "unit": "shares",
+        "change_pct": -38.06824584313597,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "2324": {
+      "name": "仁寶",
+      "market": "TWSE",
+      "theme": "ODM",
+      "date": "20261224",
+      "foreign": {
+        "buy": 11915048,
+        "sell": 11697543,
+        "net": 217505
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 2287000,
+        "net": -2287000
+      },
+      "dealer": {
+        "net": 747504
+      },
+      "institutional_net": -1321991,
+      "institutional_reconciliation": {
+        "component_sum": -1321991,
+        "official_total": -1321991,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 26002529,
+        "latest_volume": 18720755,
+        "previous_close": 25.95,
+        "latest_close": 26.0,
+        "unit": "shares",
+        "change_pct": -28.004099139741367,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "6213": {
+      "name": "聯茂",
+      "market": "TWSE",
+      "theme": "CCL",
+      "date": "20261224",
+      "foreign": {
+        "buy": 6153262,
+        "sell": 8298861,
+        "net": -2145599
+      },
+      "trust": {
+        "buy": 227000,
+        "sell": 80000,
+        "net": 147000
+      },
+      "dealer": {
+        "net": 45868
+      },
+      "institutional_net": -1952731,
+      "institutional_reconciliation": {
+        "component_sum": -1952731,
+        "official_total": -1952731,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 17523553,
+        "latest_volume": 18991234,
+        "previous_close": 392.0,
+        "latest_close": 407.5,
+        "unit": "shares",
+        "change_pct": 8.375476137744432,
+        "direction": "increase",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "2303": {
+      "name": "聯電",
+      "market": "TWSE",
+      "theme": "晶圓代工",
+      "date": "20261224",
+      "foreign": {
+        "buy": 13732214,
+        "sell": 27668686,
+        "net": -13936472
+      },
+      "trust": {
+        "buy": 18188760,
+        "sell": 7569000,
+        "net": 10619760
+      },
+      "dealer": {
+        "net": 950490
+      },
+      "institutional_net": -2366222,
+      "institutional_reconciliation": {
+        "component_sum": -2366222,
+        "official_total": -2366222,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 73141437,
+        "latest_volume": 58271920,
+        "previous_close": 82.1,
+        "latest_close": 82.3,
+        "unit": "shares",
+        "change_pct": -20.329812497394606,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "2344": {
+      "name": "華邦電",
+      "market": "TWSE",
+      "theme": "記憶體",
+      "date": "20261224",
+      "foreign": {
+        "buy": 16971726,
+        "sell": 18408120,
+        "net": -1436394
+      },
+      "trust": {
+        "buy": 5771,
+        "sell": 2166000,
+        "net": -2160229
+      },
+      "dealer": {
+        "net": -217176
+      },
+      "institutional_net": -3813799,
+      "institutional_reconciliation": {
+        "component_sum": -3813799,
+        "official_total": -3813799,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 52632795,
+        "latest_volume": 51313402,
+        "previous_close": 100.0,
+        "latest_close": 98.1,
+        "unit": "shares",
+        "change_pct": -2.5067887806452194,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "2408": {
+      "name": "南亞科",
+      "market": "TWSE",
+      "theme": "記憶體",
+      "date": "20261224",
+      "foreign": {
+        "buy": 11637020,
+        "sell": 21577889,
+        "net": -9940869
+      },
+      "trust": {
+        "buy": 6435406,
+        "sell": 1996000,
+        "net": 4439406
+      },
+      "dealer": {
+        "net": 445625
+      },
+      "institutional_net": -5055838,
+      "institutional_reconciliation": {
+        "component_sum": -5055838,
+        "official_total": -5055838,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 49319427,
+        "latest_volume": 48949904,
+        "previous_close": 276.5,
+        "latest_close": 270.0,
+        "unit": "shares",
+        "change_pct": -0.749244308941388,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "6770": {
+      "name": "力積電",
+      "market": "TWSE",
+      "theme": "晶圓代工/記憶體",
+      "date": "20261224",
+      "foreign": {
+        "buy": 10759344,
+        "sell": 19391954,
+        "net": -8632610
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 165000,
+        "net": -165000
+      },
+      "dealer": {
+        "net": -407732
+      },
+      "institutional_net": -9205342,
+      "institutional_reconciliation": {
+        "component_sum": -9205342,
+        "official_total": -9205342,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 75684042,
+        "latest_volume": 44241622,
+        "previous_close": 47.25,
+        "latest_close": 46.65,
+        "unit": "shares",
+        "change_pct": -41.544319210646805,
+        "direction": "decrease",
+        "source": "TWSE"
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "3081": {
+      "name": "聯亞",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 2106918,
+        "sell": 1814375,
+        "net": 292543
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 888338,
+        "net": -888338
+      },
+      "dealer": {
+        "buy": 39050,
+        "sell": 59212,
+        "net": -20162
+      },
+      "institutional_net": -615957,
+      "institutional_reconciliation": {
+        "component_sum": -615957,
+        "official_total": -615957,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 3117,
+        "latest_volume": 5147,
+        "previous_close": 1345.0,
+        "latest_close": 1285.0,
+        "unit": "lots",
+        "change_pct": 65.12672441450111,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "3131": {
+      "name": "弘塑",
+      "market": "TPEx",
+      "theme": "半導體設備",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 221718,
+        "sell": 194961,
+        "net": 26757
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 50000,
+        "net": -50000
+      },
+      "dealer": {
+        "buy": 7986,
+        "sell": 5916,
+        "net": 2070
+      },
+      "institutional_net": -21173,
+      "institutional_reconciliation": {
+        "component_sum": -21173,
+        "official_total": -21173,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 452,
+        "latest_volume": 356,
+        "previous_close": 1085.0,
+        "latest_close": 1100.0,
+        "unit": "lots",
+        "change_pct": -21.238938053097346,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "3162": {
+      "name": "精確",
+      "market": "TPEx",
+      "theme": "AI散熱/金屬零組件",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 361831,
+        "sell": 246000,
+        "net": 115831
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "buy": 0,
+        "sell": 543,
+        "net": -543
+      },
+      "institutional_net": 115288,
+      "institutional_reconciliation": {
+        "component_sum": 115288,
+        "official_total": 115288,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 2066,
+        "latest_volume": 1053,
+        "previous_close": 51.4,
+        "latest_close": 51.3,
+        "unit": "lots",
+        "change_pct": -49.03194578896418,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "3163": {
+      "name": "波若威",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 1419572,
+        "sell": 1489487,
+        "net": -69915
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "buy": 51928,
+        "sell": 48065,
+        "net": 3863
+      },
+      "institutional_net": -66052,
+      "institutional_reconciliation": {
+        "component_sum": -66052,
+        "official_total": -66052,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 5043,
+        "latest_volume": 4409,
+        "previous_close": 337.5,
+        "latest_close": 337.5,
+        "unit": "lots",
+        "change_pct": -12.571881816379138,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "3324": {
+      "name": "雙鴻",
+      "market": "TPEx",
+      "theme": "散熱",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 1814077,
+        "sell": 1729961,
+        "net": 84116
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "buy": 136182,
+        "sell": 71021,
+        "net": 65161
+      },
+      "institutional_net": 149277,
+      "institutional_reconciliation": {
+        "component_sum": 149277,
+        "official_total": 149277,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 2707,
+        "latest_volume": 4873,
+        "previous_close": 759.0,
+        "latest_close": 795.0,
+        "unit": "lots",
+        "change_pct": 80.0147765053565,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "3363": {
+      "name": "上詮",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 1071384,
+        "sell": 1372838,
+        "net": -301454
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "institutional_net": -301454,
+      "institutional_reconciliation": {
+        "component_sum": -301454,
+        "official_total": -301454,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1369,
+        "latest_volume": 2619,
+        "previous_close": 215.5,
+        "latest_close": 218.0,
+        "unit": "lots",
+        "change_pct": 91.30752373995617,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "3529": {
+      "name": "力旺",
+      "market": "TPEx",
+      "theme": "矽智財/IP",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 1076201,
+        "sell": 904693,
+        "net": 171508
+      },
+      "trust": {
+        "buy": 139500,
+        "sell": 0,
+        "net": 139500
+      },
+      "dealer": {
+        "buy": 140813,
+        "sell": 82493,
+        "net": 58320
+      },
+      "institutional_net": 369328,
+      "institutional_reconciliation": {
+        "component_sum": 369328,
+        "official_total": 369328,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 3412,
+        "latest_volume": 2177,
+        "previous_close": 3785.0,
+        "latest_close": 3670.0,
+        "unit": "lots",
+        "change_pct": -36.1957796014068,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "4966": {
+      "name": "譜瑞-KY",
+      "market": "TPEx",
+      "theme": "高速傳輸IC",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 98351,
+        "sell": 175236,
+        "net": -76885
+      },
+      "trust": {
+        "buy": 30000,
+        "sell": 0,
+        "net": 30000
+      },
+      "dealer": {
+        "buy": 11078,
+        "sell": 7861,
+        "net": 3217
+      },
+      "institutional_net": -43668,
+      "institutional_reconciliation": {
+        "component_sum": -43668,
+        "official_total": -43668,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 600,
+        "latest_volume": 343,
+        "previous_close": 390.5,
+        "latest_close": 387.0,
+        "unit": "lots",
+        "change_pct": -42.833333333333336,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "4979": {
+      "name": "華星光",
+      "market": "TPEx",
+      "theme": "光通訊",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 3981589,
+        "sell": 3495000,
+        "net": 486589
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 250000,
+        "net": -250000
+      },
+      "dealer": {
+        "buy": 75395,
+        "sell": 65420,
+        "net": 9975
+      },
+      "institutional_net": 246564,
+      "institutional_reconciliation": {
+        "component_sum": 246564,
+        "official_total": 246564,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 10114,
+        "latest_volume": 11344,
+        "previous_close": 278.5,
+        "latest_close": 269.0,
+        "unit": "lots",
+        "change_pct": 12.161360490409322,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "5274": {
+      "name": "信驊",
+      "market": "TPEx",
+      "theme": "伺服器管理IC",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 530214,
+        "sell": 321539,
+        "net": 208675
+      },
+      "trust": {
+        "buy": 18200,
+        "sell": 215600,
+        "net": -197400
+      },
+      "dealer": {
+        "buy": 44476,
+        "sell": 42713,
+        "net": 1763
+      },
+      "institutional_net": 13038,
+      "institutional_reconciliation": {
+        "component_sum": 13038,
+        "official_total": 13038,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 414,
+        "latest_volume": 865,
+        "previous_close": 10620.0,
+        "latest_close": 9650.0,
+        "unit": "lots",
+        "change_pct": 108.93719806763285,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "6187": {
+      "name": "萬潤",
+      "market": "TPEx",
+      "theme": "半導體設備",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 1341009,
+        "sell": 901092,
+        "net": 439917
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 513000,
+        "net": -513000
+      },
+      "dealer": {
+        "buy": 26446,
+        "sell": 28503,
+        "net": -2057
+      },
+      "institutional_net": -75140,
+      "institutional_reconciliation": {
+        "component_sum": -75140,
+        "official_total": -75140,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1479,
+        "latest_volume": 2250,
+        "previous_close": 613.0,
+        "latest_close": 610.0,
+        "unit": "lots",
+        "change_pct": 52.12981744421907,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "6223": {
+      "name": "旺矽",
+      "market": "TPEx",
+      "theme": "半導體測試",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 725508,
+        "sell": 497955,
+        "net": 227553
+      },
+      "trust": {
+        "buy": 6000,
+        "sell": 281000,
+        "net": -275000
+      },
+      "dealer": {
+        "buy": 69899,
+        "sell": 52398,
+        "net": 17501
+      },
+      "institutional_net": -29946,
+      "institutional_reconciliation": {
+        "component_sum": -29946,
+        "official_total": -29946,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 1426,
+        "latest_volume": 1345,
+        "previous_close": 2970.0,
+        "latest_close": 2955.0,
+        "unit": "lots",
+        "change_pct": -5.68022440392707,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流出"
+    },
+    "6274": {
+      "name": "台燿",
+      "market": "TPEx",
+      "theme": "CCL/高速材料",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 4667089,
+        "sell": 4902291,
+        "net": -235202
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 592000,
+        "net": -592000
+      },
+      "dealer": {
+        "buy": 687682,
+        "sell": 200167,
+        "net": 487515
+      },
+      "institutional_net": -339687,
+      "institutional_reconciliation": {
+        "component_sum": -339687,
+        "official_total": -339687,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "outflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 7152,
+        "latest_volume": 11730,
+        "previous_close": 509.0,
+        "latest_close": 520.0,
+        "unit": "lots",
+        "change_pct": 64.01006711409396,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流出"
+    },
+    "6488": {
+      "name": "環球晶",
+      "market": "TPEx",
+      "theme": "半導體材料",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 1154886,
+        "sell": 1045873,
+        "net": 109013
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 0,
+        "net": 0
+      },
+      "dealer": {
+        "buy": 82117,
+        "sell": 131458,
+        "net": -49341
+      },
+      "institutional_net": 59672,
+      "institutional_reconciliation": {
+        "component_sum": 59672,
+        "official_total": 59672,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 6451000,
+        "latest_volume": 3079000,
+        "previous_close": 516.0,
+        "latest_close": 524.0,
+        "unit": "shares",
+        "change_pct": -52.27096574174547,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "TPEx official monthly HTML historical quote; previous-day published TPEx lots normalized to shares."
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    },
+    "6510": {
+      "name": "精測",
+      "market": "TPEx",
+      "theme": "半導體測試",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 987171,
+        "sell": 360107,
+        "net": 627064
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 544000,
+        "net": -544000
+      },
+      "dealer": {
+        "buy": 47478,
+        "sell": 29949,
+        "net": 17529
+      },
+      "institutional_net": 100593,
+      "institutional_reconciliation": {
+        "component_sum": 100593,
+        "official_total": 100593,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 818,
+        "latest_volume": 1463,
+        "previous_close": 1715.0,
+        "latest_close": 1675.0,
+        "unit": "lots",
+        "change_pct": 78.85085574572128,
+        "direction": "increase",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量增＋法人資金流入"
+    },
+    "8299": {
+      "name": "群聯",
+      "market": "TPEx",
+      "theme": "儲存控制IC",
+      "date": "2026/12/24",
+      "foreign": {
+        "buy": 974536,
+        "sell": 687697,
+        "net": 286839
+      },
+      "trust": {
+        "buy": 0,
+        "sell": 2000,
+        "net": -2000
+      },
+      "dealer": {
+        "buy": 46684,
+        "sell": 110674,
+        "net": -63990
+      },
+      "institutional_net": 220849,
+      "institutional_reconciliation": {
+        "component_sum": 220849,
+        "official_total": 220849,
+        "difference": 0,
+        "matches": true,
+        "policy": "components_must_match_official_total"
+      },
+      "institutional_direction": "inflow",
+      "volume": {
+        "previous_date_roc": "115/12/23",
+        "latest_date_roc": "115/12/24",
+        "previous_date": "20261223",
+        "latest_date": "20261224",
+        "previous_volume": 2316,
+        "latest_volume": 2061,
+        "previous_close": 1560.0,
+        "latest_close": 1610.0,
+        "unit": "lots",
+        "change_pct": -11.010362694300513,
+        "direction": "decrease",
+        "source": "TPEx",
+        "notes": [
+          "以上資料不含上櫃股票鉅額交易",
+          "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+        ]
+      },
+      "normalized_date": "20261224",
+      "quadrant": "量縮＋法人資金流入"
+    }
+  },
+  "holdings_supplement": {
+    "status": "HEALTHY",
+    "target_date": "20261224",
+    "stocks": {
+      "8039": {
+        "name": "台虹",
+        "market": "TWSE",
+        "theme": "電子材料",
+        "date": "20261224",
+        "foreign": {
+          "buy": 1789438,
+          "sell": 1892592,
+          "net": -103154
+        },
+        "trust": {
+          "buy": 0,
+          "sell": 0,
+          "net": 0
+        },
+        "dealer": {
+          "net": -11028
+        },
+        "institutional_net": -114182,
+        "institutional_reconciliation": {
+          "component_sum": -114182,
+          "official_total": -114182,
+          "difference": 0,
+          "matches": true,
+          "policy": "components_must_match_official_total"
+        },
+        "institutional_direction": "outflow",
+        "volume": {
+          "previous_date_roc": "115/12/23",
+          "latest_date_roc": "115/12/24",
+          "previous_date": "20261223",
+          "latest_date": "20261224",
+          "previous_volume": 4298534,
+          "latest_volume": 4213185,
+          "previous_close": 116.5,
+          "latest_close": 120.5,
+          "unit": "shares",
+          "change_pct": -1.9855373948420518,
+          "direction": "decrease",
+          "source": "TWSE"
+        },
+        "normalized_date": "20261224",
+        "quadrant": "量縮＋法人資金流出"
+      },
+      "1595": {
+        "name": "川寶",
+        "market": "TPEx",
+        "theme": "電子零組件",
+        "date": "2026/12/24",
+        "foreign": {
+          "buy": 48000,
+          "sell": 46000,
+          "net": 2000
+        },
+        "trust": {
+          "buy": 0,
+          "sell": 0,
+          "net": 0
+        },
+        "dealer": {
+          "buy": 1215,
+          "sell": 947,
+          "net": 268
+        },
+        "institutional_net": 2268,
+        "institutional_reconciliation": {
+          "component_sum": 2268,
+          "official_total": 2268,
+          "difference": 0,
+          "matches": true,
+          "policy": "components_must_match_official_total"
+        },
+        "institutional_direction": "inflow",
+        "volume": {
+          "previous_date_roc": "115/12/23",
+          "latest_date_roc": "115/12/24",
+          "previous_date": "20261223",
+          "latest_date": "20261224",
+          "previous_volume": 174,
+          "latest_volume": 107,
+          "previous_close": 51.2,
+          "latest_close": 51.4,
+          "unit": "lots",
+          "change_pct": -38.50574712643679,
+          "direction": "decrease",
+          "source": "TPEx",
+          "notes": [
+            "以上資料不含上櫃股票鉅額交易",
+            "ETF證券代號第六碼為K、C者，表示該ETF以外幣交易，其一交易單位(張)應為100受益權或其整倍數，請詳其公開說明書。"
+          ]
+        },
+        "normalized_date": "20261224",
+        "quadrant": "量縮＋法人資金流入"
+      }
+    },
+    "errors": []
+  }
+}
